@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160d27">
+    <title>Un diciembre mágico 💜</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="estrellas"></div>
+    <div id="nieve"></div>
+
+    <!-- PANTALLA DE BIENVENIDA -->
+    <main class="pantalla-inicio" id="inicio">
+
+        <p class="encabezado">✦ LLEGO DICIEMBRE Y CON ESO QUIERO DARTE ESTE REGALO ✦</p>
+
+        <h1 id="titulo">Una pequeña sorpresa te espera...</h1>
+
+        <p class="subtitulo">La magia de la Navidad está a punto de comenzar</p>
+
+        <div class="escena">
+            <div class="marco-puerta">
+
+                <button class="puerta" id="puerta" aria-label="Abrir la puerta">
+
+                    <div class="decoracion">
+                        <span>❄</span>
+                        <span>✦</span>
+                        <span>❄</span>
+                    </div>
+
+                    <div class="corona">🎄</div>
+                    <div class="placa">BIENVENIDA</div>
+                    <div class="perilla"></div>
+
+                </button>
+
+            </div>
+        </div>
+
+        <p class="indicacion" id="indicacion">✧ Toca la puerta para comenzar ✧</p>
+
+        <p class="firma">Hecho con mucho cariño ♡</p>
+
+    </main>
+
+
+    <!-- MENÚ DEL CALENDARIO -->
+    <main class="pantalla-menu oculto" id="menu">
+
+        <p class="encabezado">✦ NUESTRO DICIEMBRE MÁGICO ✦</p>
+
+        <h1>24 pequeñas sorpresas, espero te guste con mucho cariño para ti...... 💜</h1>
+
+        <p class="subtitulo">Cada día se esconde un regalito especial que prepare para ti.</p>
+
+        <div class="calendario" id="calendario"></div>
+
+        <p class="mensaje-menu" id="mensajeMenu">
+            ✧ Elige una cajita para descubrir tu sorpresa ✧
+        </p>
+
+        <p class="firma">Con cariño, para ti ♡</p>
+
+    </main>
+
+
+    <!-- VENTANA DE LOS REGALOS -->
+    <div class="modal-regalo oculto" id="modalRegalo">
+
+        <div class="contenido-regalo">
+
+            <button class="cerrar-regalo" id="cerrarRegalo" aria-label="Cerrar regalo">×</button>
+
+            <div class="titulo-regalo">
+                <span>🎀</span>
+                <h2 id="tituloRegalo">¡Feliz Día 1! 💜</h2>
+            </div>
+
+            <div class="cuerpo-regalo">
+
+                <div class="zona-foto">
+
+                    <div class="marco-foto">
+
+                        <div class="foto-contenedor">
+
+                            <img id="fotoRegalo" src="" alt="Nuestro recuerdo">
+
+                            <p id="fotoError" class="foto-error oculto">
+                                🌷 Aquí irá nuestra fotografía 🌷
+                            </p>
+
+                        </div>
+
+                        <p>tu ♡</p>
+
+                    </div>
+
+                </div>
+
+                <div class="zona-mensaje">
+
+                    <div class="decoracion-corazones">♡ ♥ ♡</div>
+
+                    <p id="mensajeRegalo">Aquí aparecerá un mensaje especial.</p>
+
+                    <div class="decoracion-corazones">♡ ✧ ♡</div>
+
+                </div>
+
+            </div>
+
+            <div class="decoracion-final">🌷 🧸 💜 🌷</div>
+
+            <button class="continuar-regalo" id="continuarRegalo">
+                ♡ Continuar ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- EXPERIENCIA ESPECIAL DEL DÍA 24 -->
+    <section class="sorpresa-24 oculto" id="sorpresa24"
+        aria-label="Sorpresa especial del día 24">
+
+        <div class="luces-24"></div>
+
+
+        <!-- PRIMERA PANTALLA -->
+        <div class="pantalla-24 entrada-24" id="entrada24">
+
+            <div class="destello-24">✦</div>
+
+            <p class="fecha-24">24 DE DICIEMBRE · CON CARIÑO ♡</p>
+
+            <h2>Una sorpresa<br>para ti <span>💜</span></h2>
+
+            <p class="texto-entrada-24">He preparado algo especial...</p>
+
+            <button class="boton-24" id="continuar24">
+                CONTINUAR <span>✧</span>
+            </button>
+
+        </div>
+
+
+        <!-- SEGUNDA PANTALLA -->
+        <div class="contenido-24 oculto" id="contenido24">
+
+            <p class="sobre-24">✦ UNA PEQUEÑA SORPRESA PARA TI ✦</p>
+
+            <h2 class="titulo-24">Un ramo para alguien especial</h2>
+
+            <div class="ramo-marco-24">
+
+                <img
+                    src="fotos/ramo-tulipanes-morados.png"
+                    alt="Ramo de tulipanes morados"
+                    class="ramo-24">
+
+                <span class="brillo-ramo brillo-a">✦</span>
+                <span class="brillo-ramo brillo-b">✧</span>
+                <span class="brillo-ramo brillo-c">✦</span>
+
+            </div>
+
+            <div class="carta-24">
+
+                <p class="saludo-24">Para ti, morena bonita 💜</p>
+
+                <p id="dedicatoria24">
+                    Quería que el último regalito fuera diferente.
+                    Preparé esta pequeña sorpresa con mucho cariño y
+                    espero que te saque una sonrisa. Nunca dejes de
+                    perseguir tus sueños; deseo de corazón que consigas
+                    todo aquello que te propongas. 🌷
+                </p>
+
+                <p class="firma-24">Con mucho cariño ♡</p>
+
+            </div>
+
+
+            <!-- AUDIO DEL DÍA 24 -->
+            <div class="audio-24">
+
+                <p>Un mensajito especial para ti</p>
+
+                <audio id="musicaFondo24" loop preload="auto">
+                    <source src="musica/fondo24.mp4" type="audio/mp4">
+                </audio>
+
+                <audio id="audio24" controls preload="metadata">
+                    <source src="musica/mensaje24.ogg" type="audio/ogg">
+                </audio>
+
+                <small>Escucha este mensajito que preparé para ti. 💜</small>
+
+            </div>
+
+
+            <button class="boton-cerrar-24" id="cerrar24">
+                Volver al calendario ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
